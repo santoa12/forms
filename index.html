@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Permanent+Marker&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: whitesmoke;
+            font-family: Georgia, serif;
+        }
+
+        #page {
+            width: 900px;
+            max-width: 95%;
+            margin: 0 auto;
+            background-color: white;
+            min-height: 100vh;
+            border: 1px solid dimgray;
+            box-shadow: 2px 3px 6px gray;
+        }
+
+        header {
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        header h1 {
+            font-family: "Bebas Neue", sans-serif;
+            font-size: 64px;
+            margin: 25px 0;
+            text-shadow: 2px 3px 6px gold;
+        }
+
+        nav a {
+            display: block;
+            width: 150px;
+            margin: 0 auto;
+            padding: 8px;
+            background-color: gold;
+            color: black;
+            text-decoration: none;
+            border-radius: 6px;
+            font-family: Roboto, sans-serif;
+        }
+
+        nav a:hover {
+            background-color: darkslategray;
+        }
+
+        main {
+            width: 80%;
+            margin: 35px auto;
+        }
+
+        form {
+            width: 600px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 24px;
+
+            background-color: lightpink;
+            border-radius: 12px;
+			font-family: "Montserrat", sans-serif;
+            font-size: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 8px;
+
+            border: 1px solid #777;
+            font-family: Roboto, sans-serif;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        fieldset {
+            margin: 16px 0;
+            padding: 15px;
+        }
+
+        fieldset label {
+            display: inline;
+        }
+
+        fieldset p {
+            margin-bottom: 10px;
+        }
+
+        select {
+            width: 50%;
+        }
+
+        input[type="submit"] {
+            display: block;
+
+            width: 200px;
+            height: 42px;
+
+            margin: 24px auto 0;
+
+            background-color: lightcyan;
+            border: 1px solid #666;
+            border-radius: 6px;
+
+            font-family: Roboto, sans-serif;
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            opacity: 0.75;
+        }
+
+        footer {
+            width: 80%;
+            margin: 40px auto;
+            text-align: center;
+			font-family: "Bebas Neue", sans-serif;
+			font-size: 20px;
+        }
+		#Banner-img {
+		width: 100%;
+		height: 200px;
+		object-fit: cover;
+		object-position: 0% 72%;
+		clip-path: inset(0px 0px 0px 0px)
+    </style>
+</head>
+
+<body>
+
+<div id="page">
+<img id="Banner-img" src="popmartbanner.jpg" alt="Shaped cropped image"/>
+    <header>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+
+        <h1>Contact</h1>
+
+    </header>
+
+
+    <main>
+
+        <form action="#" method="POST">
+
+            <div class="form-group">
+                <label for="first-name">First name</label>
+                <input type="text" id="first-name" name="first-name">
+            </div>
+
+
+            <div class="form-group">
+                <label for="last-name">Last name</label>
+                <input type="text" id="last-name" name="last-name">
+            </div>
+
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject">
+            </div>
+
+
+            <div class="form-group">
+                <label for="message">Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write message here.">
+                </textarea>
+            </div>
+
+
+            <fieldset>
+
+                <p>What is your reason for contact?</p>
+
+                <input
+                    type="radio"
+                    id="option1"
+                    name="interest"
+                    value="option1">
+
+                <label for="option1">Return/ Refund</label>
+
+                <br>
+
+
+                <input
+                    type="radio"
+                    id="option2"
+                    name="interest"
+                    value="option2">
+
+                <label for="option2">Product information</label>
+
+                <br>
+
+
+                <input
+                    type="radio"
+                    id="option3"
+                    name="interest"
+                    value="option3">
+
+                <label for="option3">Other/ General Inquiry</label>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <p>What are you interested in? Check all that apply.</p>
+
+                <input
+                    type="checkbox"
+                    id="choice1"
+                    name="choices"
+                    value="choice1">
+
+                <label for="choice1">Blind Boxes</label>
+
+                <br>
+
+
+                <input
+                    type="checkbox"
+                    id="choice2"
+                    name="choices"
+                    value="choice2">
+
+                <label for="choice2">Plushies</label>
+
+                <br>
+
+
+                <input
+                    type="checkbox"
+                    id="choice3"
+                    name="choices"
+                    value="choice3">
+
+                <label for="choice3">Collectibles</label>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <label for="time">How did you hear about us?</label>
+
+                <select id="time" name="time">
+
+                    <option value="asap">Instagram</option>
+
+                    <option value="week">
+                        Google
+                    </option>
+
+                    <option value="month">
+                        Tik Tok
+                    </option>
+
+                    <option value="later">
+                        Word of Mouth
+                    </option>
+
+                </select>
+
+            </fieldset>
+
+
+            <input type="submit" value="Send">
+
+        </form>
+
+    </main>
+
+
+    <footer>
+
+        <h2>Contact</h2>
+
+        <p>
+            Thanks for getting in touch!
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+
+</html>
